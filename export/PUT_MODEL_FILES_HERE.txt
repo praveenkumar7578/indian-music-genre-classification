@@ -1,0 +1,1 @@
+Copy best_model.pt and config.json from Colab's /content/export/ folder into this folder before running the app.
